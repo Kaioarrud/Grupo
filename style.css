@@ -82,11 +82,14 @@ html{
     height: 40px;
     width: 250px;
     margin-top: 30px;
-    border: 0.5px solid #ff5a00;
-    color: #ff5a00;
+    border: 0.4px solid  #ff5a00;;
+    color: black;
+ background-color: white;
+
 }
 .btn:hover{
-    background-color: #ff5a00;
+    background-color: #ff5a00;;
+    color: black;
 }
 
 /*Corpo*/
@@ -101,7 +104,7 @@ html{
     height: 270px;
     width: 350px;
     margin-top: 30px;
-        margin: 20px;
+    margin: 20px;
     border-radius: 10px;
     box-shadow: 4px 4px 10px black;
 }
@@ -114,7 +117,10 @@ html{
  margin: 20px;
 }
 .tech img{
-    margin: 20px;
+   border-radius: 20px;
+   margin: 20px;
+   width: 60px;
+   height: 50px;
 }
 .techh{
     width: 70px;
@@ -141,6 +147,8 @@ html{
     border-radius: 10px;
     width: 500px;
     height: 300px;
+        box-shadow: 4px 4px 10px black;
+
 }
 .sobre{
      display: flex;
@@ -163,25 +171,47 @@ html{
      align-items: center;
     height: 85px;
 }
+.va{
+    display: flex;
+   justify-content: space-between;
+   text-align: center;
+}
 .valor{
     display: flex;
     flex-direction: column;
-    text-align: center;
+    margin: 70px;
 }
-
+.valor h1{
+    color: #fc6701;
+}
+.valor p{
+    color: black;
+}
 
 .solucoes{
    display: flex;    
+   flex-direction: column;
+   align-items: center;
+   height: 150px;
+}
+.so{
+    display: flex;
     justify-content: space-around;
-    align-items: center;
-    height: 150px;
 }
 .solu{
   display: flex;
   flex-direction: column;
-  margin-right: 20px;
-
+  margin: 30px;
+  margin-right: 180px;
 }
+.dev{
+    margin: 30px;
+}
+.solu h4 {
+    color:  #ff5a00;
+}
+
+
 footer{
        display: flex;
        flex-direction: column;
