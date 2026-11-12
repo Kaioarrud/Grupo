@@ -212,18 +212,6 @@ html{
 }
 
 
-footer{
-       display: flex;
-       flex-direction: column;
-       padding: 20px;
-       background-color: #fc6701;
-      
-}
-.fote{
-     display: flex;
-     justify-content: space-around;
-     gap: 30px;
-}
     
  hr{
     border: 0,4px solid black;
@@ -243,4 +231,19 @@ footer{
     display: flex;
     justify-content: space-around;
   padding: 20px;
+}
+
+
+
+
+footer{
+       display: flex;
+       flex-direction: column;
+       padding: 20px;
+       background-color: #fc6701;
+      
+}
+.fote{
+     display: flex;
+     justify-content: space-around;
 }

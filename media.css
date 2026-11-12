@@ -1,0 +1,60 @@
+/* Celular*/
+@media screen and (max-width:680px){
+.hero{
+    display: flex;
+    align-items: center;
+     height: 100px;
+    width: 100vw;
+}
+.next{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+.predio{
+    display: flex;
+    flex-direction: column-reverse;
+    height: auto;
+    align-items: center;
+}
+
+.local{
+    width: 350px;
+    height: 190px;
+    margin-bottom: 30px;
+}
+.invest{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+.va{
+    display: flex;
+    flex-direction: column;
+}
+.solucoes{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+.so{
+display: flex;
+    flex-direction: column;
+text-align: center;
+}
+.solu{
+   align-items: center;
+   height: auto;
+}
+}
+
+/* Tablet*/
+@media screen and (min-width: 768px) and (max-width: 1023px){
+    
+}
+/*Desktop*/
+
+@media (max-width: 1024px){
+    
+}
