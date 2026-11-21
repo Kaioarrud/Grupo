@@ -1,16 +1,25 @@
-/* Celular*/
-@media screen and (max-width:680px){
+
+@media screen and (max-width:700px){
 .hero{
     display: flex;
     align-items: center;
      height: 100px;
     width: 100vw;
 }
+.text {
+    height: 30px;
+    margin-top: 300px;
+    margin-right: 20px;
+    display: flex;
+    font-size: 1rem;
+   
+}
 .next{
     display: flex;
     flex-direction: column;
     align-items: center;
     height: auto;
+    margin-top: 400px;
 }
 .predio{
     display: flex;
@@ -28,6 +37,7 @@
     display: flex;
     flex-direction: column;
     height: auto;
+    
 }
 .va{
     display: flex;
@@ -47,14 +57,102 @@ text-align: center;
    align-items: center;
    height: auto;
 }
+
+#btn-mobile{
+    display: flex;
+ background: none;
+   padding: 10px;
+  cursor: pointer;
+  gap: .5rem;
+  border: none;
+  color: black;
+  margin-top: 10px;
+   
 }
+#menu {
+    display: block;
+    position: absolute;
+    width: 100%;
+    right: 0px;
+    height: 0px;
+    top: 70px;
+visibility: hidden;
+overflow-y: hidden;
+background: rgb(255, 255, 255);
+transition: .6s;
+ text-align: center;
+}
+.btn-cab{
+  margin-left: 10px;
+  font-weight: 100;
+
+}
+ 
+#nav.active #menu{
+    height: calc(100vh  - 25px);
+    visibility: visible;
+}
+#hambuger{
+    border-top: 2px solid;
+    width: 20px;
+}
+ #hambuger::after, #hambuger::before{
+    content: '';
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: rgb(0,0,0) ;
+    margin-top: 5px;
+    transition: .3s;
+    position: relative;
+ }
+/*Vamos fazer vira um X */
+#nav.active #hambuger{
+    border-top: transparent;
+}
+#nav.active #hambuger::after{
+    transform: rotate(-135deg);
+    top: -7px;
+}
+#nav.active #hambuger::before{
+      transform: rotate(135deg);
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* Tablet*/
 @media screen and (min-width: 768px) and (max-width: 1023px){
-    
+
 }
 /*Desktop*/
 
 @media (max-width: 1024px){
     
 }
+  
