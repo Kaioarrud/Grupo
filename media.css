@@ -1,25 +1,40 @@
 
-@media screen and (max-width:700px){
+@media screen and (max-width:768px){
 .hero{
     display: flex;
     align-items: center;
-     height: 100px;
+    height: 100px;
     width: 100vw;
-}
-.text {
-    height: 30px;
-    margin-top: 300px;
-    margin-right: 20px;
-    display: flex;
-    font-size: 1rem;
    
 }
+.text{
+    
+    height: auto;
+    margin-top: 30rem;
+    margin-right: 20px;
+    text-align: center;
+}
+.text h2{
+       align-items: center;
+       margin-top: 7rem;
+       
+}
+.text h1{
+    text-align: center;
+    margin-top: 20px;
+}
+.text p{
+  text-align: center;
+  font-size: 1rem;
+  
+}
+
 .next{
     display: flex;
     flex-direction: column;
     align-items: center;
     height: auto;
-    margin-top: 400px;
+    margin-top: 30rem;
 }
 .predio{
     display: flex;
@@ -27,6 +42,36 @@
     height: auto;
     align-items: center;
 }
+
+.sobre{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sobre h2{
+    text-align: center;
+            margin-right: 45px;
+            margin-top: 5px;
+}
+.sobre h1{
+    text-align: center;
+        font-size: 1.1rem;
+            margin-right: 45px;
+                        margin-top: 5px;
+
+}
+.sobre p {
+    text-align: center;
+         font-size: 0.9rem;
+            margin-right: 45px;
+            margin-top: 5px;
+}
+.sobre .btn{
+    text-align: center;
+    margin-right: 65px;
+
+}
+
 
 .local{
     width: 350px;
@@ -46,16 +91,39 @@
 .solucoes{
     display: flex;
     flex-direction: column;
-    height: auto;
-}
+
+   }
 .so{
 display: flex;
     flex-direction: column;
 text-align: center;
 }
-.solu{
-   align-items: center;
-   height: auto;
+
+.footer-container {
+    display:flex;
+      flex-direction: column;
+    align-items: center;
+}
+.link{
+      margin-right: 15rem;   
+              font-size: 15px;
+
+    }
+
+    .contact{
+        margin-right: 15rem;
+        font-size: 15px;
+
+    }
+    .contact h3{
+        font-size: 15px;
+        font-weight: 700;
+    }
+.link,
+.contact,
+.news{
+    border-left: none;
+    
 }
 
 #btn-mobile{
@@ -117,9 +185,9 @@ transition: .6s;
 #nav.active #hambuger::before{
       transform: rotate(135deg);
 }
+
+
 }
-
-
 
 
 
