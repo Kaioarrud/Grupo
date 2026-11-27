@@ -1,6 +1,7 @@
 
 @media screen and (max-width:768px){
-html , body{
+
+    html , body{
         overflow-x: hidden;
         height: 100%;
     }
@@ -119,7 +120,7 @@ text-align: center;
     width: 298px;
        margin-left: 140px;
 }
-}
+
 .footer-container {
     display:flex;
       flex-direction: column;
@@ -207,14 +208,15 @@ transition: .6s;
       transform: rotate(135deg);
 }
 
+
+
+
+
+
+
+
+
 }
-
-
-
-
-
-
-
 
 
 
