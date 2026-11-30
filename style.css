@@ -212,11 +212,13 @@ body{
     display: flex;
    justify-content: space-between;
    text-align: center;
+  
 }
 .valor{
     display: flex;
     flex-direction: column;
     margin: 70px;
+
 }
 .valor h1{
     color: #fc6701;

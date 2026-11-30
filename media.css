@@ -1,4 +1,4 @@
-
+/* Mobile*/
 @media screen and (max-width:768px){
 
     html , body{
@@ -219,30 +219,164 @@ transition: .6s;
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Tablet*/
-@media screen and (min-width: 768px) and (max-width: 1023px){
+@media screen and (min-width: 798px) and (max-width: 1023px){
+
+
+.hero{
+    display: flex;
+    align-items: center;
+    height: 300px;
+    width: 100vw;
+}
+.text{
+    
+    height: auto;
+      margin-right: 30rem;
 
 }
-/*Desktop*/
+.text h2{
+       align-items: center;
+       font-size: 10px;    
+       margin-top: 20px;
+}
+.text h1{
+        font-size: 2rem;
+}
+.text p {
+    font-size: 10px;
+}
+.btn{
+    width: 150px;
+    font-size: 8px;
+    margin-bottom: 80px;
+}
+.next{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
 
-@media (max-width: 1024px){
+.tech p{
+        font-size: 0.6rem;
+
+}
+.predio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        height: auto;
+}
+.local{
+    
+   width: 40%;   
+    height: 190px; 
+  
+  margin-bottom: 70px;
+  
+}
+.sobre{
+    margin-top: 70px;
+    font-size: 0.8rem;
+
+}
+.invest{
+    display: flex;
+    flex-direction: column;
+    height: auto;
     
 }
-  
+.va{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+.solucoes{
+    display: flex;
+    justify-content: center;
+
+   }
+.so{
+display: flex;
+    justify-content: center;
+}
+.solu , h4{
+           font-size: 1.2rem;
+margin-top: 25px;
+}
+.solu h1{
+           font-size: 1.5rem;
+
+}
+.dev p {
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+.info{
+  text-align: center;
+}
+.social p {
+  font-size: 0.8rem;
+  width: 20px;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer-container {
+    display:flex;
+    justify-content: space-between;
+     align-items: center;
+}
+.social{
+    display: flex;
+    width: 30px;
+    text-align: center;
+}
+.link,
+.contact,
+.news{
+    border-left: none;
+    
+}
+}
+/*
+.footer-container{
+    display: flex;
+   
+
+}
+
+.social p{
+     font-size: 0.8rem;
+     align-items: center;
+     width: 100px;
+     height: 208px;
+}
+
+.link{
+     font-size: 0.8rem;
+}
+.contact{
+     font-size: 0.8rem;
+}
+.news strong{
+     font-size: 0.8rem;
+}
+.news p{
+     font-size: 0.8rem;
+}
+input{
+ width: 90px;
+} 
+
+}
+
+
+
+
+
+/*Desktop*/
+
+@media (max-width: 1024px){}
