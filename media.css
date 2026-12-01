@@ -249,7 +249,8 @@ transition: .6s;
 .btn{
     width: 150px;
     font-size: 8px;
-    margin-bottom: 80px;
+        margin-bottom: 90px;
+
 }
 .next{
     display: flex;
@@ -259,7 +260,7 @@ transition: .6s;
 
 .tech p{
         font-size: 0.6rem;
-
+        height: 40px;
 }
 .predio{
     display: flex;
@@ -315,62 +316,11 @@ margin-top: 25px;
 .info{
   text-align: center;
 }
-.social p {
-  font-size: 0.8rem;
-  width: 20px;
-}
-.footer{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-.footer-container {
-    display:flex;
-    justify-content: space-between;
-     align-items: center;
-}
-.social{
-    display: flex;
-    width: 30px;
-    text-align: center;
-}
-.link,
-.contact,
-.news{
-    border-left: none;
-    
-}
-}
-/*
-.footer-container{
-    display: flex;
-   
+
+.news {
+display: none;
 
 }
-
-.social p{
-     font-size: 0.8rem;
-     align-items: center;
-     width: 100px;
-     height: 208px;
-}
-
-.link{
-     font-size: 0.8rem;
-}
-.contact{
-     font-size: 0.8rem;
-}
-.news strong{
-     font-size: 0.8rem;
-}
-.news p{
-     font-size: 0.8rem;
-}
-input{
- width: 90px;
-} 
-
 }
 
 
