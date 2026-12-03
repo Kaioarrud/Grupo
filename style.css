@@ -18,6 +18,7 @@ body{
       max-width: 100vw;
       width: 100%;
 }
+
 /* Cabeçalho */
 .container{
     display: flex;
@@ -25,37 +26,46 @@ body{
     width: 100vw;
     height: 70px;
     background-color: white;
+    position: fixed;
 }
 .menu{
    display: flex;
    justify-content: space-around;  
    margin-bottom: 20px;
+
 }
+
 .menu1{
     display: flex;
      flex-direction: column;
-   
+
+
     padding: 10px;
     font-family: "Poppins", sans-serif;
       font-weight: 300;
 }
 .menu1:hover{
     color: #fc6701;
+
+
 }
 .btn-cab{
     border-radius: 30px;
-    width: 160px;
-    height: 40px;
+    width: 130px;
+    height: 35px;
     border: none;
     font-size: 0,4rem;
-    margin-left: 70px;
+    margin-left: 30px;
         font-family: "Poppins", sans-serif;
     font-weight: 500;
+    border: 1px solid;
+     
 
 }
 .btn-cab:hover{
     color: #000000;
     background-color: #fc6701;
+     transform: scale(1.1);
 }
 .logo img{
     width: 80%;
@@ -63,7 +73,30 @@ body{
     margin-top: 5px;
     
 }
+.zap{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     position: fixed;
 
+    width: 60px;
+    height: 60px;
+   
+    border-radius: 50%;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    
+    background: #53cf01;
+     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+.zap img {
+    width: 35px;
+    filter: brightness(0) invert(1);
+}
+.zap:hover{
+    transform: scale(1.1);
+}
 /*Estrutura do site*/
 
 .hero{
@@ -124,7 +157,7 @@ body{
      cursor: pointer;
 }
 .tech:hover{
-    background-color: #ff5a00;;
+    background-color: whitesmoke;
 }
 .tech{
     background-color: white;
