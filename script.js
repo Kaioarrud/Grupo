@@ -51,3 +51,77 @@ window.addEventListener('scroll', () => {
 });
 
 
+const slider = document.querySelector('.slider');
+const slides = document.querySelectorAll('.slide');
+
+const btnNext = document.querySelector('.Next');
+const btnPrev = document.querySelector('.Prev');
+
+let indice = 0;
+
+// Quantidade de cartões visíveis
+
+function QuantidadeVisivel(){
+    if (window.innerWidth <= 500){
+        return 1;
+    }
+
+    if (window.innerWidth <= 768){
+        return 2;
+    }
+    return 3;
+}
+
+// Movimentar carrosel 
+
+function mostrarSlide(){
+    const visiveis = QuantidadeVisivel();
+    
+    const limite = slides.length - visiveis;
+    
+    if (indice > limite) {
+        indice = 0;
+
+    }
+    if (indice < 0) {
+        indice = limite;
+    }
+     
+    const largura = slides[0].getBoundingClientRect().width;
+    const espaco = 20;
+
+    slider.style.transform = `translateX(-${indice * (largura + espaco)}px)`;
+
+}
+
+// Próximo 
+
+function proximoSlide() {
+
+    indice++;
+
+    mostrarSlide();
+}
+
+// Anterior 
+
+function slideAnterior() {
+
+    indice--;
+
+    mostrarSlide();
+}
+
+// BOTÕES 
+
+btnNext.addEventListener('click', proximoSlide);
+btnPrev.addEventListener('click', slideAnterior);
+
+
+// Automático 
+
+setInterval(proximoSlide, 5000);
+// Atualizar ao redimensionar 
+
+window.addEventListener('resize', mostrarSlide);
+  

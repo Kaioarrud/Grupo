@@ -8,16 +8,16 @@
 .hero{
     display: flex;
     align-items: center;
-    height: 100px;
+    height: 200px;
     width: 100vw;
 }
 .logo img{
-    margin-top: 10px;
+    margin-right: 50px;
     height: 45px;
     width: 150px;
+    margin-top: 10px;
 }
 .text{
-    
     height: auto;
     margin-top: 30rem;
     margin-right: 20px;
@@ -25,8 +25,7 @@
 }
 .text h2{
        align-items: center;
-       margin-top: 7rem;
-       
+       margin-top: 9rem;
 }
 .text h1{
     text-align: center;
@@ -157,6 +156,7 @@ text-align: center;
   border: none;
   color: black;
   margin-top: 10px;
+  margin-left: 30px;
    
 }
 #menu {
@@ -207,17 +207,52 @@ transition: .6s;
 #nav.active #hambuger::before{
       transform: rotate(135deg);
 }
+.slider{
+    text-align: center;
+}
+.depoimentos{
+    width: 90%;
+    margin: 30px auto;
+}
 
-
-
-
-
-
-
-
+.slide{
+    flex: 0 0 100%;
+    box-sizing: border-box;
+        padding: 20px;
 
 }
 
+.slider{
+    gap: 15px;
+}
+
+.slider-container{
+    overflow: hidden;
+    width: 100%;
+}
+.slide{
+    flex : 0 0 100%;
+    box-sizing: border-box;
+    padding: 20px;
+        text-align: center;
+
+}
+.slide h4{
+    font-size: 10px;
+    margin-right: 76px;
+
+}
+.slide p{
+    font-size: 14px;
+    line-height: 1.6;
+}
+.controle button {
+     width: 45px;
+     height: 45px;
+}
+
+
+}
 
 /* Tablet*/
 @media screen and (min-width: 798px) and (max-width: 1023px){
@@ -226,11 +261,10 @@ transition: .6s;
 .hero{
     display: flex;
     align-items: center;
-    height: 300px;
-    width: 100vw;
+    width: 100%;
+    max-width: 1100px;
 }
-.text{
-    
+.text{    
     height: auto;
       margin-right: 30rem;
 
@@ -240,6 +274,7 @@ transition: .6s;
        font-size: 10px;    
        margin-top: 20px;
 }
+
 .text h1{
         font-size: 2rem;
 }
@@ -249,7 +284,7 @@ transition: .6s;
 .btn{
     width: 150px;
     font-size: 8px;
-        margin-bottom: 90px;
+            margin: 5px 10px auto;     
 
 }
 .next{
@@ -262,18 +297,11 @@ transition: .6s;
         font-size: 0.6rem;
         height: 40px;
 }
-.predio{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-        height: auto;
-}
+
 .local{
     
    width: 40%;   
     height: 190px; 
-  
-  margin-bottom: 70px;
   
 }
 .sobre{
@@ -322,10 +350,6 @@ display: none;
 
 }
 }
-
-
-
-
 
 /*Desktop*/
 
