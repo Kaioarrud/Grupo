@@ -45,8 +45,6 @@ body{
 }
 .menu1:hover{
     color: #fc6701;
-
-
 }
 .btn-cab{
     border-radius: 30px;
@@ -58,8 +56,6 @@ body{
         font-family: "Poppins", sans-serif;
     font-weight: 500;
     border: 1px solid;
-     
-
 }
 .btn-cab:hover{
     color: #000000;
@@ -67,10 +63,9 @@ body{
      transform: scale(1.1);
 }
 .logo img{
-    width: 80%;
-    height: 75%;
-    margin-top: 5px;
-    
+    width: 90%;
+    height: 65%;
+    margin-top: 10px;
 }
 .zap{
     display: flex;
@@ -155,8 +150,13 @@ body{
     height: 300px;
      cursor: pointer;
 }
+/* Pequeno efeito ao passar o mouse */
+
 .tech:hover{
     background-color: whitesmoke;
+    transform: translatey(-10px);
+    transition: transform 0.5s ease;
+    
 }
 .tech{
     background-color: white;
@@ -188,6 +188,7 @@ body{
    margin: 20px;
    width: 60px;
    height: 50px;
+     
 }
 a{
     text-decoration: none;
